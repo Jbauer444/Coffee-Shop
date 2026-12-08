@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Bean | Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>The Cozy Bean Coffee Shop</h1>
+
+        <button id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Our Menu</h2>
+
+        <div class="filters">
+            <button data-category="all">All Items</button>
+            <button data-category="hot">Hot Drinks</button>
+            <button data-category="cold">Cold Drinks</button>
+            <button data-category="pastries">Pastries</button>
+            <button data-category="sandwiches">Sandwiches</button>
+        </div>
+
+        <div id="menu-items" class="menu-grid">
+        </div>
+
+        <dialog id="order-dialog">
+            <h2 id="order-name"></h2>
+
+            <img id="order-image" src="" alt="">
+
+            <p id="order-description"></p>
+            <p id="order-price"></p>
+
+            <button id="confirm-order">Confirm</button>
+            <button id="cancel-order">Cancel</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Cozy Bean Coffee Shop</p>
+    </footer>
+
+</body>
+</html>
